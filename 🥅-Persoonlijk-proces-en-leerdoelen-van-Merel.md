@@ -4,7 +4,7 @@ Het was de opdracht om samen met mijn team een squad pagina te bouwen. We moeste
 
     Ontwerpen
 
-We maakten individueel veel schetsen van wat wij dachten wat een goede optie voor een lay out zou zijn en door middel van stemmen eindigden we uiteindelijk met het persoontje met de twee computerschermen die Elina had bedacht.
+We maakten individueel veel schetsen van wat wij dachten wat een goede optie voor een lay out zou zijn en door middel van stemmen eindigden we uiteindelijk met het persoontje met de twee computerschermen die Elina had bedacht. We voegden ook het idee van muziek toe dat Amber had bedacht.
 
     Bouwen
 
